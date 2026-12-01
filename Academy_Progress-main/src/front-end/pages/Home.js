@@ -15,6 +15,7 @@ export default function Home() {
                     <Link><div class ='card' id='card2'> <h1>Create Account</h1></div> </Link>
                 </div>
             </div>
+            
         </>
 
     );
